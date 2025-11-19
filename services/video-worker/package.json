@@ -1,0 +1,13 @@
+{
+  "name": "@services/video-worker",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "python3 src/main.py",
+    "build": "echo 'Python worker build - setup venv or docker image'",
+    "start": "python3 src/main.py",
+    "lint": "echo 'Python linting (ruff/black) goes here'",
+    "typecheck": "echo 'mypy or pyright for Python type-checking'",
+    "clean": "rm -rf __pycache__ .pytest_cache"
+  }
+}

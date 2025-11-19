@@ -1,0 +1,16 @@
+{
+  "name": "@apps/web",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Web app dev - implement Next.js here'",
+    "build": "echo 'Web app build'",
+    "start": "echo 'Web app start'",
+    "lint": "echo 'Web app lint'",
+    "typecheck": "echo 'Web app typecheck'",
+    "clean": "rm -rf .next out dist"
+  },
+  "dependencies": {
+    "@repo/shared": "workspace:*"
+  }
+}
