@@ -1,0 +1,16 @@
+{
+  "name": "@apps/mobile",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Mobile app dev - implement React Native / Expo here'",
+    "build": "echo 'Mobile app build'",
+    "start": "echo 'Mobile app start'",
+    "lint": "echo 'Mobile app lint'",
+    "typecheck": "echo 'Mobile app typecheck'",
+    "clean": "rm -rf dist .expo"
+  },
+  "dependencies": {
+    "@repo/shared": "workspace:*"
+  }
+}
